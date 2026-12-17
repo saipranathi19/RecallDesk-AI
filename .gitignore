@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# SQLite databases
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+
+# Logs, temporary scripts & local agent metadata
+*.log
+logs/
+.agents/
+.gemini/
+diag_*.py
+investigate_*.py
+test_phase*.py
+test_sqlite_full.py
+test_compare_wifi.py
+test_live_fixes.py
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
